@@ -1,4 +1,4 @@
-# Natours – Tour Booking Landing Page (Tutorial Project)
+# Natours – Tour Booking Landing Page
 
 It’s a beautifully designed landing page for a fictional tour booking service.  
 My goal was to practice advanced SCSS techniques and improve my frontend skills.
